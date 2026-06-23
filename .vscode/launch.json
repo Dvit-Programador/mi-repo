@@ -1,0 +1,21 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "Main",
+            "projectName": "proyeto_crud_java_14ffbd9"
+        },
+        {
+            "name": "Launch Main",
+            "type": "java",
+            "request": "launch",
+            "mainClass": "Main",
+            "projectName": "proyeto_crud_java",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        }
+    ]
+}
